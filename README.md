@@ -49,6 +49,12 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 Les deux fichiers `.grist` arrivent **reliés** : les noms saisis dans les réunions, les points et les actions sont reliés à leur fiche de l'annuaire par des colonnes calculées (`…_fiche`, `Participants_fiches`), une action de réunion reprend le projet de sa réunion (`Actions_reunion.Projet`), et les propositions et votants de la consultation peuvent rejoindre l'annuaire. Le texte saisi est toujours gardé. Depuis les widgets, une action de réunion se reporte dans le plan d'action du projet et une proposition retenue lance un projet.
 
+## Statistiques de visite et émargement
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
+L'onglet *Émargement* d'une réunion (grist-reunion) note les présents pendant la séance ; sans table `Presences`, il propose de la créer.
+
 ## Données et droits d'accès
 
 Les votes de la page *Décider ensemble* portent l'adresse de leur auteur, visible des propriétaires dans la table `Votes`. L'espace contient aussi les **règles d'accès** de grist-projet, qui protègent les projets restreints. Elles ne concernent que les tables de projets. L'annuaire y ajoute le rôle *gestionnaire de l'annuaire* (fiches modifiables sans être propriétaire) et empêche un visiteur anonyme de lire les personnes. Vérifiez les règles dans *Permissions avancées* avant d'inviter l'équipe.
