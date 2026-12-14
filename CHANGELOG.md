@@ -3,6 +3,9 @@
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
 
+## 2026-12-14 (volets des projets)
+- Fichiers `espace-collaboratif.grist` et `espace-collaboratif-exemple.grist` mis à jour par la migration de grist-projet : table `Volets`, colonne `Actions.Volet`, droits d'écriture par volet, visibilité « Fiche seule » et ses règles d'accès. L'exemple contient trois volets fictifs. Aucune donnée retirée ni renommée. Un document déjà installé se met à jour depuis le bandeau du widget projet.
+
 ## 2026-12-03 (statistiques de visite, émargement)
 - Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
 - L'onglet *Émargement* d'une réunion (grist-reunion) note les présents pendant la séance ; sans table `Presences`, il propose de la créer.
